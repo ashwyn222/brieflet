@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief: Contact us</title>
+<meta name="description" content="Brief is a news app for Android with short summaries of top stories. Contact the developer here.">
+<style>
+  :root {
+    --bg: #f8f6f1;
+    --surf: #ffffff;
+    --ink: #1b1a17;
+    --body: #2f2c27;
+    --ink2: #5c5850;
+    --line: rgba(27, 26, 23, .10);
+    --acc: #1f7a5a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131210;
+      --surf: #1c1b18;
+      --ink: #efebe3;
+      --body: #d9d4ca;
+      --ink2: #b0aa9f;
+      --line: rgba(239, 235, 227, .11);
+      --acc: #62c49c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--body);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; color: var(--ink); font-weight: 600; }
+  h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.01em; }
+  h2 { font-size: 1.35rem; margin: 40px 0 10px; }
+  .meta { color: var(--ink2); font-size: .95rem; margin: 0 0 28px; }
+  .summary {
+    background: var(--surf);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .summary p { margin: 0 0 8px; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--acc); }
+  strong { color: var(--ink); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink2); font-size: .9rem; }
+  .card { background: var(--surf); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 12px 0; }
+  .card .label { color: var(--ink2); font-size: .85rem; margin: 0; }
+  .card .value { font-size: 1.1rem; font-weight: 600; margin: 2px 0 0; }
+  nav { display: flex; gap: 18px; font-size: .95rem; margin-bottom: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="#about">About</a><a href="#contact">Contact us</a><a href="privacy-policy.html">Privacy policy</a></nav>
+
+  <h1>Brief</h1>
+  <p class="meta">Daily news, briefly. A news app for Android (<code>com.brief.news</code>).</p>
+
+  <h2 id="about">About</h2>
+  <p>Brief collects top stories from trusted publishers and shows each one as a short summary. Every story names its original publisher, and you can tap through to read the full article on the publisher's site.</p>
+  <p>Brief is built and maintained by an independent developer, Ashwinkumar Sharma.</p>
+
+  <h2 id="contact">Contact us</h2>
+  <p>For questions, feedback, bug reports or content concerns, contact the developer:</p>
+  <div class="card">
+    <p class="label">Email</p>
+    <p class="value"><a href="mailto:ashwyn222@gmail.com?subject=Brief%20feedback">ashwyn222@gmail.com</a></p>
+  </div>
+  <div class="card">
+    <p class="label">Developer</p>
+    <p class="value">Ashwinkumar Sharma</p>
+  </div>
+  <p>We usually reply within a few days. For corrections to an article itself, please also contact its original publisher, which is shown on every story in the app.</p>
+
+  <footer>Brief · <a href="privacy-policy.html">Privacy policy</a> · © 2026 Ashwinkumar Sharma</footer>
+</main>
+</body>
+</html>
